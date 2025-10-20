@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>賽車遊戲</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>賽車遊戲</h1>
+    <div id="startMenu">
+        <h2>選擇你的賽車和場景</h2>
+        <div class="options">
+            <div class="option-group">
+                <label>賽車顏色:</label>
+                <div id="carColorChoices" class="choices-container">
+                    <div class="choice-card car-choice selected" data-value="yellow" style="background-color: yellow;"></div>
+                    <div class="choice-card car-choice" data-value="blue" style="background-color: #6495ED;"></div>
+                    <div class="choice-card car-choice" data-value="pink" style="background-color: #FFB6C1;"></div>
+                </div>
+            </div>
+            <div class="option-group">
+                <label>選擇場景:</label>
+                <div id="sceneChoices" class="choices-container">
+                    <div class="choice-card scene-choice selected" data-value="road">
+                        <canvas id="scenePreviewRoad" width="60" height="50"></canvas>
+                        <span>馬路</span>
+                    </div>
+                    <div class="choice-card scene-choice" data-value="boardwalk">
+                        <canvas id="scenePreviewBoardwalk" width="60" height="50"></canvas>
+                        <span>木棧道</span>
+                    </div>
+                    <div class="choice-card scene-choice" data-value="grass">
+                        <canvas id="scenePreviewGrass" width="60" height="50"></canvas>
+                        <span>草地</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button id="startGameBtn">開始遊戲</button>
+    </div>
+    <canvas id="gameCanvas"></canvas>
+    <div id="gameOverScreen" style="display:none;">
+        <h2>遊戲結束</h2>
+        <p>你的分數: <span id="finalScore">0</span></p>
+        <button id="restartGameBtn">重新開始</button>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
